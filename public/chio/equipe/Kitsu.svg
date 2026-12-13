@@ -1,0 +1,15 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Kitsu normal"><ellipse cx="100" cy="190" rx="52" ry="6" fill="rgba(15,23,42,0.12)"></ellipse>
+<path d="M140 168 C178 168 186 128 170 112 C176 140 160 150 140 150 Z" fill="#ff8a3d" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M168 116 C176 126 176 136 172 144 C164 134 162 124 168 116 Z" fill="#ffffff"></path>
+<rect x="60" y="126" width="80" height="58" rx="26" fill="#1f2433" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<path d="M92 132 L92 150 M108 132 L108 150" stroke="#ffffff" stroke-width="3" stroke-linecap="round"></path>
+<path d="M50 60 L46 18 L82 44 Z" fill="#ff8a3d" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M150 60 L154 18 L118 44 Z" fill="#ff8a3d" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M52 40 L49 22 L64 34 Z M148 40 L151 22 L136 34 Z" fill="#1b1f2e"></path>
+<ellipse cx="100" cy="86" rx="58" ry="46" fill="#ff8a3d" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse>
+<path d="M44 92 C60 92 80 104 100 124 C120 104 140 92 156 92 C152 116 128 132 100 132 C72 132 48 116 44 92 Z" fill="#ffffff"></path>
+<ellipse cx="80" cy="84" rx="5.8" ry="8.0" fill="#1b1f2e"></ellipse><circle cx="82.0" cy="81.2" r="2.0" fill="#ffffff"></circle><ellipse cx="120" cy="84" rx="5.8" ry="8.0" fill="#1b1f2e"></ellipse><circle cx="122.0" cy="81.2" r="2.0" fill="#ffffff"></circle>
+<circle cx="80" cy="84" r="17" fill="none" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="120" cy="84" r="17" fill="none" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle>
+<path d="M97 84 L103 84" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<ellipse cx="100" cy="110" rx="7" ry="5" fill="#1b1f2e"></ellipse></svg>

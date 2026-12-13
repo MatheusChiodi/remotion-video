@@ -1,0 +1,13 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Astro normal"><ellipse cx="100" cy="190" rx="52" ry="6" fill="rgba(15,23,42,0.12)"></ellipse>
+<rect x="52" y="122" width="96" height="50" rx="16" fill="#cfd6e0" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<rect x="64" y="126" width="72" height="58" rx="24" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<rect x="84" y="140" width="32" height="20" rx="6" fill="#e2e8f0" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<circle cx="94" cy="150" r="4" fill="#ff5555"></circle><circle cx="106" cy="150" r="4" fill="#5ef0a8"></circle>
+<rect x="44" y="134" width="22" height="34" rx="11" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect><rect x="134" y="134" width="22" height="34" rx="11" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<path d="M100 26 L100 10" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="100" cy="10" r="6" fill="#ff5555" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle>
+<circle cx="100" cy="78" r="54" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle>
+<rect x="56" y="50" width="88" height="58" rx="26" fill="#1f2a2c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<path d="M66 60 Q76 54 88 56" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"></path>
+<ellipse cx="84" cy="80" rx="6.5" ry="9.0" fill="#5ef0a8"></ellipse><circle cx="86.2" cy="76.8" r="2.2" fill="#ffffff"></circle><ellipse cx="116" cy="80" rx="6.5" ry="9.0" fill="#5ef0a8"></ellipse><circle cx="118.2" cy="76.8" r="2.2" fill="#ffffff"></circle>
+<path d="M92 96 Q100 101 108 96" fill="none" stroke="#5ef0a8" stroke-width="3" stroke-linecap="round"></path></svg>

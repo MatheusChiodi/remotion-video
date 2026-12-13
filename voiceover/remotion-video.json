@@ -1,0 +1,65 @@
+{
+  "engine": "clone",
+  "clone": {
+    "ref": "voice/ref-2.clean.wav",
+    "refText": "voice/ref-2.txt",
+    "takes": 3
+  },
+  "speed": 1,
+  "lines": [
+    {
+      "id": "01-hook",
+      "at": 0.3,
+      "text": "Gravar locução, achar música, exportar..."
+    },
+    {
+      "id": "02-reveal",
+      "at": 3.5,
+      "text": "E se o vídeo fosse código?"
+    },
+    {
+      "id": "03-code",
+      "at": 6.8,
+      "text": "O roteiro é um JSON: cada fala com seu tempo exato na cena."
+    },
+    {
+      "id": "04-voice",
+      "at": 11.3,
+      "text": "Voz neural, offline. Sem API, sem custo."
+    },
+    {
+      "id": "05-score",
+      "at": 15.4,
+      "text": "A trilha é gerada por código, bate em cada corte e abaixa quando alguém fala."
+    },
+    {
+      "id": "06-formats",
+      "at": 20.5,
+      "text": "Um componente, todos os formatos."
+    },
+    {
+      "id": "07-render",
+      "at": 25,
+      "text": "Um comando, e o MP4 sai pronto."
+    },
+    {
+      "id": "08-cta",
+      "at": 28.2,
+      "text": "Seu próximo vídeo é um commit. Open source, no GitHub."
+    }
+  ],
+  "score": {
+    "duration": 34.4,
+    "transpose": -3,
+    "cuts": [
+      6.37,
+      10.97,
+      15.07,
+      20.17,
+      24.77,
+      27.87
+    ],
+    "reveal": 3.1,
+    "pulseFrom": 6.37
+  }
+}

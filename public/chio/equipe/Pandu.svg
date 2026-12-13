@@ -1,0 +1,15 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Pandu normal"><ellipse cx="100" cy="190" rx="52" ry="6" fill="rgba(15,23,42,0.12)"></ellipse>
+<ellipse cx="100" cy="150" rx="50" ry="36" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse>
+<rect x="62" y="166" width="24" height="20" rx="10" fill="#1b1f2e"></rect><rect x="114" y="166" width="24" height="20" rx="10" fill="#1b1f2e"></rect>
+<circle cx="56" cy="42" r="17" fill="#1b1f2e"></circle><circle cx="144" cy="42" r="17" fill="#1b1f2e"></circle>
+<circle cx="100" cy="84" r="54" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle>
+<ellipse cx="78" cy="88" rx="16" ry="20" transform="rotate(20 78 88)" fill="#1b1f2e"></ellipse>
+<ellipse cx="122" cy="88" rx="16" ry="20" transform="rotate(-20 122 88)" fill="#1b1f2e"></ellipse>
+<ellipse cx="80" cy="86" rx="5.8" ry="8.0" fill="#ffffff"></ellipse><circle cx="82.0" cy="83.2" r="2.0" fill="#ffffff"></circle><ellipse cx="120" cy="86" rx="5.8" ry="8.0" fill="#ffffff"></ellipse><circle cx="122.0" cy="83.2" r="2.0" fill="#ffffff"></circle>
+<ellipse cx="100" cy="108" rx="7" ry="5" fill="#1b1f2e"></ellipse>
+<path d="M92 118 Q100 124 108 118" fill="none" stroke="#1b1f2e" stroke-width="3" stroke-linecap="round"></path>
+<rect x="104" y="128" width="34" height="34" rx="6" fill="#ff5555" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<path d="M138 136 C150 136 150 154 138 154" fill="none" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M114 122 C110 114 118 110 114 102 M126 122 C122 114 130 110 126 102" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"></path>
+<ellipse cx="58" cy="140" rx="14" ry="20" fill="#1b1f2e"></ellipse><ellipse cx="110" cy="152" rx="14" ry="10" fill="#1b1f2e"></ellipse></svg>

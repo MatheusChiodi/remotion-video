@@ -47,3 +47,6 @@ desktop.ini
 # Local Claude / agent state
 .claude/settings.local.json
 .memory-team
+.tts-env
+.voice-ref-raw
+voice/

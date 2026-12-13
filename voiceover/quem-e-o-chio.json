@@ -1,0 +1,87 @@
+{
+  "engine": "clone",
+  "clone": {
+    "ref": "voice/ref-2.clean.wav",
+    "refText": "voice/ref-2.txt",
+    "takes": 3
+  },
+  "speed": 1,
+  "maxPauseSec": 0.28,
+  "lines": [
+    {
+      "id": "01-hook",
+      "at": 0.1,
+      "text": "Tem um robô de moletom morando dentro deste PC. Prazer: eu sou o Chio."
+    },
+    {
+      "id": "02-loop",
+      "at": 5.56,
+      "text": "Eu lidero oitenta e quatro especialistas. E tem uma coisa que eu paro pra pedir.",
+      "caption": "Eu lidero 84 especialistas. E tem uma coisa que eu paro pra pedir."
+    },
+    {
+      "id": "03-city",
+      "at": 10.72,
+      "text": "Aqui dentro, cada projeto vira um prédio. E eu ando pela cidade de olho em todos."
+    },
+    {
+      "id": "04-engine",
+      "at": 15.99,
+      "text": "Meu motor é o Claude Code, num terminal de verdade, com o seu login e as suas permissões."
+    },
+    {
+      "id": "05-guild",
+      "at": 22.34,
+      "text": "Pensa numa guilda de RPG: você traz a missão, eu monto o grupo."
+    },
+    {
+      "id": "06-party",
+      "at": 26.93,
+      "text": "Búgui caça bug. Pena escreve roteiro. Tatu cuida da segurança. Cada um é uma skill.",
+      "caption": "Bugi caça bug. Pena escreve roteiro. Tatu cuida da segurança. Cada um é uma skill."
+    },
+    {
+      "id": "07-voice",
+      "at": 33.8,
+      "text": "Dá pra pedir digitando. Ou falando, se você configurar a voz: aí eu respondo em voz alta."
+    },
+    {
+      "id": "08-gate",
+      "at": 40.6,
+      "text": "E antes de um passo sensível, tipo apagar arquivo ou fazer deploy?"
+    },
+    {
+      "id": "09-ask",
+      "at": 44.76,
+      "text": "Eu paro e pergunto: posso?"
+    },
+    {
+      "id": "10-meta",
+      "at": 48.44,
+      "text": "Este vídeo também foi missão da equipe. Seis membros, um de cada vez."
+    },
+    {
+      "id": "11-cta",
+      "at": 53.31,
+      "text": "Qual missão você me daria primeiro? Comenta aí, segue o MChiodi, e bora destravar isso!"
+    }
+  ],
+  "score": {
+    "duration": 60,
+    "transpose": 2,
+    "cuts": [
+      5.56,
+      10.72,
+      15.99,
+      22.34,
+      26.93,
+      33.8,
+      40.6,
+      44.76,
+      48.44,
+      53.31
+    ],
+    "reveal": 5.56,
+    "pulseFrom": 10.72
+  }
+}

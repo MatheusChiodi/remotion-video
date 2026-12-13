@@ -1,0 +1,84 @@
+{
+  "engine": "clone",
+  "clone": {
+    "ref": "voice/ref-2.clean.wav",
+    "refText": "voice/ref-2.txt",
+    "takes": 3
+  },
+  "speed": 1,
+  "lines": [
+    {
+      "id": "01-hook",
+      "at": 0.2,
+      "text": "Seu Claude Code tá no nível um. E dá pra upar ele com skills.",
+      "caption": "Seu Claude Code tá no nível 1. E dá pra upar ele com skills."
+    },
+    {
+      "id": "02-what",
+      "at": 4.75,
+      "text": "Skill é uma pasta com um skill ponto md: instruções que o Claude só carrega quando precisa.",
+      "caption": "Skill é uma pasta com um SKILL.md: instruções que o Claude só carrega quando precisa."
+    },
+    {
+      "id": "03-init",
+      "at": 11.25,
+      "text": "Antes de tudo: barra init. Ele lê seu projeto e escreve o Claude ponto md.",
+      "caption": "Antes de tudo: /init. Ele lê seu projeto e escreve o CLAUDE.md."
+    },
+    {
+      "id": "04-superpowers",
+      "at": 16.34,
+      "text": "Nó um: Superpowers. Brainstorming, plano, teste antes e debug com método."
+    },
+    {
+      "id": "05-npc",
+      "at": 22.99,
+      "text": "Resultado: ele para de sair codando igual NPC sem rota."
+    },
+    {
+      "id": "06-frontend",
+      "at": 28.13,
+      "text": "Nó dois: front-end design. Tela com cara de produto, não de template.",
+      "caption": "Nó dois: frontend-design. Tela com cara de produto, não de template."
+    },
+    {
+      "id": "07-testing",
+      "at": 33.42,
+      "text": "Nó três: web app testing. Ele abre o navegador e testa o que acabou de fazer.",
+      "caption": "Nó três: webapp-testing. Ele abre o navegador e testa o que acabou de fazer."
+    },
+    {
+      "id": "08-creator",
+      "at": 38.61,
+      "text": "Mas a mais forte é a skill creator: você ensina uma vez, e ele faz do seu jeito pra sempre.",
+      "caption": "Mas a mais forte é a skill-creator: você ensina uma vez, e ele faz do seu jeito pra sempre."
+    },
+    {
+      "id": "09-yours",
+      "at": 44.41,
+      "text": "Seu deploy, seu padrão de commit, seu jeito de escrever. Tudo vira skill."
+    },
+    {
+      "id": "10-cta",
+      "at": 49.43,
+      "text": "Árvore completa. Qual skill você cria primeiro? Comenta e segue o MChiodi."
+    }
+  ],
+  "score": {
+    "duration": 60,
+    "transpose": -1,
+    "cuts": [
+      4.75,
+      11.25,
+      16.34,
+      22.99,
+      28.13,
+      33.42,
+      38.61,
+      44.41,
+      49.43
+    ],
+    "reveal": 4.75,
+    "pulseFrom": 16.34
+  }
+}

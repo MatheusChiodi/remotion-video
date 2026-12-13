@@ -1,0 +1,11 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Holo normal"><defs><filter id="Holo-glholnor300" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"></feGaussianBlur></filter><linearGradient id="Holo-hgholnor300" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dffce"></stop><stop offset="0.55" stop-color="#4be4ff"></stop><stop offset="1" stop-color="#7c93ff"></stop></linearGradient></defs>
+<ellipse cx="100" cy="182" rx="46" ry="9" fill="#1f2a3a"></ellipse>
+<ellipse cx="100" cy="178" rx="38" ry="6" fill="#4be4ff" opacity="0.6"></ellipse>
+<path d="M70 176 L80 150 M130 176 L120 150" stroke="#4be4ff" stroke-width="2" opacity="0.4"></path>
+<g filter="url(#Holo-glholnor300)" opacity="0.6"><path d="M100 24 C132 56 152 88 152 116 C152 148 128 166 100 166 C72 166 48 148 48 116 C48 88 68 56 100 24 Z" fill="url(#Holo-hgholnor300)"></path></g>
+<path d="M100 24 C132 56 152 88 152 116 C152 148 128 166 100 166 C72 166 48 148 48 116 C48 88 68 56 100 24 Z" fill="url(#Holo-hgholnor300)" fill-opacity="0.85" stroke="#ffffff" stroke-width="3"></path>
+<path d="M60 110 L140 110 M56 126 L144 126 M60 142 L140 142" stroke="#ffffff" stroke-width="1.5" opacity="0.35"></path>
+<ellipse cx="82" cy="112" rx="7.9" ry="11.0" fill="#1b1f2e"></ellipse><circle cx="84.8" cy="108.2" r="2.8" fill="#ffffff"></circle><ellipse cx="118" cy="112" rx="7.9" ry="11.0" fill="#1b1f2e"></ellipse><circle cx="120.8" cy="108.2" r="2.8" fill="#ffffff"></circle>
+<path d="M90 136 Q100 144 110 136" fill="none" stroke="#1b1f2e" stroke-width="3.5" stroke-linecap="round"></path>
+<path d="M156 46 L160 56 L170 60 L160 64 L156 74 L152 64 L142 60 L152 56 Z" fill="#ffb86c"></path></svg>
