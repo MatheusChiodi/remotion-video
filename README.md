@@ -55,6 +55,7 @@ Recording a voiceover, finding royalty-free music and re-exporting each ad for R
 | `CockpitLinkedIn` · `CockpitSquare` | 4:5 · 1:1 | Ad for Cockpit, a status panel for Claude Code |
 | `PrompterAd` · `PrompterAdVertical` | 4:5 · 9:16 | Ad for Prompter MChiodi, a voice-driven teleprompter |
 | `FlintpadLinkedIn` · `FlintpadSquare` | 4:5 · 1:1 | Ad for Flintpad, an all-in-one dev workspace |
+| `RemotionVideoLinkedIn` · `RemotionVideoSquare` | 4:5 · 1:1 | Ad for this repository |
 | `VoiceoverDemo` | 1080×1920 | Minimal example of the voiceover pipeline |
 
 All compositions run at 30 fps.

@@ -1,11 +1,16 @@
 {
-  "voice": "faber",
+  "engine": "clone",
+  "clone": {
+    "ref": "voice/ref-2.clean.wav",
+    "refText": "voice/ref-2.txt",
+    "takes": 3
+  },
   "speed": 1,
   "lines": [
     {
       "id": "01-hook",
       "at": 0.3,
-      "text": "Grava vídeo tech em português? O prompter por voz trava."
+      "text": "Grava vídeo tech? O prompter por voz trava."
     },
     {
       "id": "02-problem",

@@ -1,0 +1,14 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Coaxo normal"><ellipse cx="100" cy="190" rx="52" ry="6" fill="rgba(15,23,42,0.12)"></ellipse>
+<ellipse cx="100" cy="148" rx="52" ry="38" fill="#5cc45c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse>
+<ellipse cx="100" cy="156" rx="34" ry="26" fill="#c8f0b8"></ellipse>
+<ellipse cx="54" cy="160" rx="14" ry="10" fill="#5cc45c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse><ellipse cx="146" cy="160" rx="14" ry="10" fill="#5cc45c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse>
+<path d="M36 100 C36 18 164 18 164 100" fill="none" stroke="#ff5555" stroke-width="8" stroke-linecap="round"></path>
+<circle cx="70" cy="62" r="24" fill="#5cc45c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="130" cy="62" r="24" fill="#5cc45c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle>
+<ellipse cx="100" cy="100" rx="66" ry="38" fill="#5cc45c" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse>
+<rect x="28" y="88" width="16" height="28" rx="8" fill="#ff5555" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect><rect x="156" y="88" width="16" height="28" rx="8" fill="#ff5555" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect>
+<path d="M44 108 C56 126 70 128 80 124" fill="none" stroke="#1b1f2e" stroke-width="3" stroke-linecap="round"></path>
+<circle cx="82" cy="124" r="5" fill="#1b1f2e"></circle>
+<path d="M72 104 Q100 124 128 104" fill="none" stroke="#1b1f2e" stroke-width="4" stroke-linecap="round"></path>
+<ellipse cx="66" cy="96" rx="8" ry="5" fill="#ff9aa2" opacity="0.7"></ellipse><ellipse cx="134" cy="96" rx="8" ry="5" fill="#ff9aa2" opacity="0.7"></ellipse>
+<circle cx="70" cy="60" r="14" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="70.0" cy="60.0" r="7.7" fill="#1b1f2e"></circle><circle cx="72.8" cy="57.2" r="2.5" fill="#ffffff"></circle><circle cx="130" cy="60" r="14" fill="#ffffff" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="130.0" cy="60.0" r="7.7" fill="#1b1f2e"></circle><circle cx="132.8" cy="57.2" r="2.5" fill="#ffffff"></circle></svg>

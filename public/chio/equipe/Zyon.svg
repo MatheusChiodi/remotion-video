@@ -1,0 +1,13 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Zyon normal"><defs><filter id="Zyon-glzyonor300" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"></feGaussianBlur></filter><linearGradient id="Zyon-hdzyonor300" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4256"></stop><stop offset="1" stop-color="#151925"></stop></linearGradient></defs>
+<ellipse cx="100" cy="190" rx="52" ry="6" fill="rgba(15,23,42,0.12)"></ellipse>
+<path d="M58 142 L142 142 L156 186 L44 186 Z" fill="#1b2030" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M40 150 L62 140 L70 162 L46 170 Z" fill="#2a3144" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M160 150 L138 140 L130 162 L154 170 Z" fill="#2a3144" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M100 152 L114 170 L86 170 Z" fill="#36f1ff"></path>
+<path d="M68 178 L84 178 M116 178 L132 178" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"></path>
+<path d="M100 18 C142 18 162 54 154 88 C147 118 120 136 100 140 C80 136 53 118 46 88 C38 54 58 18 100 18 Z" fill="url(#Zyon-hdzyonor300)" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<path d="M100 22 L100 52" stroke="#36f1ff" stroke-width="3" stroke-linecap="round" opacity="0.8"></path>
+<path d="M60 44 L72 58 M140 44 L128 58" stroke="#36f1ff" stroke-width="3" stroke-linecap="round" opacity="0.6"></path>
+<g filter="url(#Zyon-glzyonor300)" opacity="0.9"><ellipse cx="76" cy="88" rx="18.4" ry="9.6" transform="rotate(-18 76 88)" fill="#36f1ff"></ellipse></g><ellipse cx="76" cy="88" rx="18.4" ry="9.6" transform="rotate(-18 76 88)" fill="#36f1ff"></ellipse><g filter="url(#Zyon-glzyonor300)" opacity="0.9"><ellipse cx="124" cy="88" rx="18.4" ry="9.6" transform="rotate(18 124 88)" fill="#36f1ff"></ellipse></g><ellipse cx="124" cy="88" rx="18.4" ry="9.6" transform="rotate(18 124 88)" fill="#36f1ff"></ellipse>
+<path d="M92 118 L108 118" stroke="#36f1ff" stroke-width="3" stroke-linecap="round" opacity="0.7"></path></svg>

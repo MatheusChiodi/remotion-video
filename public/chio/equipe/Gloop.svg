@@ -1,0 +1,10 @@
+<!-- Gerado por scripts/extract_equipe.mjs. Não editar à mão. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Gloop normal"><defs><linearGradient id="Gloop-slglonor300" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a85"></stop><stop offset="0.5" stop-color="#ffb86c"></stop><stop offset="1" stop-color="#9dffce"></stop></linearGradient></defs>
+<ellipse cx="100" cy="190" rx="52" ry="6" fill="rgba(15,23,42,0.12)"></ellipse>
+<path d="M40 176 C34 120 56 52 100 52 C144 52 166 120 160 176 C150 182 142 170 136 180 C126 190 118 176 110 182 C100 190 92 178 84 182 C74 188 66 174 56 180 C50 184 44 182 40 176 Z" fill="url(#Gloop-slglonor300)" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<ellipse cx="74" cy="80" rx="12" ry="7" transform="rotate(-30 74 80)" fill="#ffffff" opacity="0.7"></ellipse>
+<circle cx="62" cy="96" r="4" fill="#ffffff" opacity="0.6"></circle>
+<ellipse cx="82" cy="116" rx="9.4" ry="13.0" fill="#1b1f2e"></ellipse><circle cx="85.2" cy="111.5" r="3.2" fill="#ffffff"></circle><ellipse cx="122" cy="116" rx="9.4" ry="13.0" fill="#1b1f2e"></ellipse><circle cx="125.2" cy="111.5" r="3.2" fill="#ffffff"></circle>
+<path d="M90 142 Q102 156 114 142 Z" fill="#7a1f2b" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+<ellipse cx="64" cy="136" rx="9" ry="5" fill="#ff5577" opacity="0.5"></ellipse><ellipse cx="140" cy="136" rx="9" ry="5" fill="#ff5577" opacity="0.5"></ellipse>
+<rect x="150" y="150" width="34" height="22" rx="10" fill="#2a3144" stroke="#1b1f2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></rect><circle cx="160" cy="161" r="3" fill="#36f1ff"></circle><circle cx="174" cy="161" r="3" fill="#ff5555"></circle></svg>
